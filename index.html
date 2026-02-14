@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARLO | Elegant Workspace Furniture</title>
+    <meta name="description"
+        content="Premium workspace furniture with warm, elegant design for professional companies.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header id="header">
+        <nav class="container nav-bar">
+            <div class="logo">ARLO</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#collections" onclick="closeMenu()">Collections</a></li>
+                <li><a href="#products" onclick="closeMenu()">Products</a></li>
+                <li><a href="#services" onclick="closeMenu()">Services</a></li>
+                <li><a href="#about" onclick="closeMenu()">About</a></li>
+                <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-slider">
+                <div class="slide active"
+                    style="background-image: linear-gradient(rgba(45, 36, 30, 0.45), rgba(45, 36, 30, 0.45)), url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&q=80&w=2000');">
+                    <div class="container hero-content">
+                        <span class="hero-tag" style="color: var(--accent-gold);">A Legacy of Comfort</span>
+                        <h1 style="color: var(--white); font-size: 4.5rem;">Elevate Your WorkSpace</h1>
+                        <p style="color: var(--bg-primary); font-style: italic; opacity: 0.9;">Minimalist design meets
+                            professional productivity. Crafted for the modern corporate
+                            environment.</p>
+                        <div class="hero-btns">
+                            <a href="#products" class="btn btn-primary"
+                                style="background-color: var(--white); color: var(--accent-brown); border-color: var(--white);">Shop
+                                Collection</a>
+                            <a href="#about" class="btn btn-secondary"
+                                style="border-color: var(--white); color: var(--white);">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collections -->
+        <section id="collections" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="hero-tag">Categories</span>
+                    <h2>Les Collections</h2>
+                </div>
+                <div class="collections-grid">
+                    <a href="#" class="collection-card">
+                        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=800"
+                            alt="Bureau Pro">
+                        <div class="collection-info">
+                            <h3>Bureau Pro</h3>
+                            <span>Explore <i data-lucide="arrow-right"></i></span>
+                        </div>
+                    </a>
+                    <a href="#" class="collection-card">
+                        <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&q=80&w=800"
+                            alt="Bureau">
+                        <div class="collection-info">
+                            <h3>Bureau</h3>
+                            <span>Explore <i data-lucide="arrow-right"></i></span>
+                        </div>
+                    </a>
+                    <a href="#" class="collection-card">
+                        <img src="https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&q=80&w=800"
+                            alt="Chaise">
+                        <div class="collection-info">
+                            <h3>Chaise</h3>
+                            <span>Explore <i data-lucide="arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Products -->
+        <section id="products" class="bg-secondary section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="hero-tag">Selection</span>
+                    <h2>Our Signature Products</h2>
+                </div>
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&q=80&w=600"
+                                alt="Nordic Pro Desk">
+                        </div>
+                        <div class="product-details">
+                            <h3>Nordic Pro Desk</h3>
+                            <p class="description">A masterpiece of minimalism for high-stakes corporate environments.
+                            </p>
+                            <div class="specs">
+                                <span><strong>Dim:</strong> 160x80x75cm</span>
+                                <span><strong>Mat:</strong> Solid Oak / Steel</span>
+                            </div>
+                            <div class="contact-info">
+                                <a href="mailto:pro@ARLO.com"><i data-lucide="mail"></i> pro@ARLO.com</a>
+                                <a href="tel:+21312345678"><i data-lucide="phone"></i> +213 123 456 78</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1580480055273-228ff5388ef8?auto=format&fit=crop&q=80&w=600"
+                                alt="Stockholm Office Chair">
+                        </div>
+                        <div class="product-details">
+                            <h3>Stockholm Office Chair</h3>
+                            <p class="description">Ergonomic excellence wrapped in premium Danish wool and oak.</p>
+                            <div class="specs">
+                                <span><strong>Dim:</strong> 65x65x110cm</span>
+                                <span><strong>Mat:</strong> Wool / Oak / Chrome</span>
+                            </div>
+                            <div class="contact-info">
+                                <a href="mailto:pro@ARLO.com"><i data-lucide="mail"></i> pro@ARLO.com</a>
+                                <a href="tel:+21312345678"><i data-lucide="phone"></i> +213 123 456 78</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=600"
+                                alt="Meeting Desk">
+                        </div>
+                        <div class="product-details">
+                            <h3>Meeting Desk</h3>
+                            <p class="description">Professional conference table designed for collaborative excellence
+                                and corporate meetings.</p>
+                            <div class="specs">
+                                <span><strong>Dim:</strong> 240x120x75cm</span>
+                                <span><strong>Mat:</strong> Walnut / Aluminum</span>
+                            </div>
+                            <div class="contact-info">
+                                <a href="mailto:pro@ARLO.com"><i data-lucide="mail"></i> pro@ARLO.com</a>
+                                <a href="tel:+21312345678"><i data-lucide="phone"></i> +213 123 456 78</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&q=80&w=600"
+                                alt="Standard Desk">
+                        </div>
+                        <div class="product-details">
+                            <h3>Standard Desk</h3>
+                            <p class="description">Versatile workstation solution perfect for modern office environments
+                                and home offices.</p>
+                            <div class="specs">
+                                <span><strong>Dim:</strong> 140x70x75cm</span>
+                                <span><strong>Mat:</strong> Oak / Steel</span>
+                            </div>
+                            <div class="contact-info">
+                                <a href="mailto:pro@ARLO.com"><i data-lucide="mail"></i> pro@ARLO.com</a>
+                                <a href="tel:+21312345678"><i data-lucide="phone"></i> +213 123 456 78</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section-padding">
+            <div class="container grid-3">
+                <div class="service-card">
+                    <i data-lucide="truck"></i>
+                    <h3>Bespoke Delivery</h3>
+                    <p>White-glove delivery service tailored to your corporate schedule.</p>
+                </div>
+                <div class="service-card">
+                    <i data-lucide="layout"></i>
+                    <h3>Office Planning</h3>
+                    <p>Our designers help you optimize your workspace for maximum productivity.</p>
+                </div>
+                <div class="service-card">
+                    <i data-lucide="shield"></i>
+                    <h3>Lifetime Warranty</h3>
+                    <p>Built to last, guaranteed for the lifetime of your business.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trusted By
+        <section id="trusted" class="bg-secondary section-padding">
+            <div class="container text-center">
+                <span class="hero-tag">Integrity</span>
+                <h2 class="mb-lg">Trusted by Leading Companies</h2>
+                <div class="logo-cloud">
+                    <div class="logo-item">
+                        <svg width="120" height="40" viewBox="0 0 120 40" fill="none">
+                            <text x="60" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="16"
+                                font-weight="600" fill="#2d241e">Microsoft</text>
+                        </svg>
+                    </div>
+                    <div class="logo-item">
+                        <svg width="120" height="40" viewBox="0 0 120 40" fill="none">
+                            <text x="60" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="16"
+                                font-weight="600" fill="#4285F4">Google</text>
+                        </svg>
+                    </div>
+                    <div class="logo-item">
+                        <svg width="120" height="40" viewBox="0 0 120 40" fill="none">
+                            <text x="60" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="16"
+                                font-weight="600" fill="#FF9900">Amazon</text>
+                        </svg>
+                    </div>
+                    <div class="logo-item">
+                        <svg width="120" height="40" viewBox="0 0 120 40" fill="none">
+                            <text x="60" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="16"
+                                font-weight="600" fill="#054ADA">IBM</text>
+                        </svg>
+                    </div>
+                    <div class="logo-item">
+                        <svg width="120" height="40" viewBox="0 0 120 40" fill="none">
+                            <text x="60" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="16"
+                                font-weight="600" fill="#555555">Apple</text>
+                        </svg>
+                    </div>
+                    <div class="logo-item">
+                        <svg width="120" height="40" viewBox="0 0 120 40" fill="none">
+                            <text x="60" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="16"
+                                font-weight="600" fill="#0668E1">Meta</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Pourquoi choisir -->
+        <section id="why-choose" class="section-padding">
+            <div class="container">
+                <div class="split-layout">
+                    <div class="split-content">
+                        <span class="hero-tag">Why Us</span>
+                        <h2>Pourquoi choisir ARLO?</h2>
+                        <ul class="check-list">
+                            <li><i data-lucide="check"></i> 100% Sustainable Scandinavian Materials</li>
+                            <li><i data-lucide="check"></i> Ergonomically Certified by Experts</li>
+                            <li><i data-lucide="check"></i> Seamless Corporate Procurement Flow</li>
+                        </ul>
+                    </div>
+                    <div class="split-image">
+                        <img src="https://images.unsplash.com/photo-1497366412874-3415097a27e7?auto=format&fit=crop&q=80&w=800"
+                            alt="Scandi Detail">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Company -->
+        <section id="about" class="bg-secondary section-padding">
+            <div class="container text-center max-w-small">
+                <span class="hero-tag">Our Story</span>
+                <h2>About ARLO</h2>
+                <p>Born from a passion for minimalist design and professional efficiency, ARLO brings the best of
+                    Scandinavian craftsmanship to the global corporate world. We believe that a beautiful workspace is
+                    the foundation of brilliant work.</p>
+            </div>
+        </section>
+
+        <!-- Contact & Locations -->
+        <section id="contact" class="section-padding">
+            <div class="container">
+                <div class="grid-2">
+                    <div class="contact-form">
+                        <h2>Contact Us</h2>
+                        <form>
+                            <input type="text" placeholder="Company Name" required>
+                            <input type="email" placeholder="Email Address" required>
+                            <textarea placeholder="How can we help?" rows="5"></textarea>
+                            <button type="submit" class="btn btn-primary w-full">Send Inquiry</button>
+                        </form>
+                    </div>
+                    <div class="locations">
+                        <h2>Our Locations</h2>
+                        <div class="location-item">
+                            <h3>Algiers HQ</h3>
+                            <p>123 Business Parkway, Algiers</p>
+                            <p>algeria@ARLO.com</p>
+                        </div>
+                        <div class="location-item">
+                            <h3>Stockholm Design Hub</h3>
+                            <p>Klarabergsgatan 50, Stockholm</p>
+                            <p>design@ARLO.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clients Opinions -->
+        <section id="testimonials" class="bg-secondary section-padding">
+            <div class="container text-center">
+                <span class="hero-tag">Voices</span>
+                <h2>Clients Opinions</h2>
+                <div class="testimonial-slider">
+                    <div class="testimonial-container">
+                        <div class="testimonial-card active">
+                            <p>"ARLO transformed our Algiers office into a productivity powerhouse. The Scandi vibe is
+                                exactly what we needed."</p>
+                            <cite>— Sarah J., Tech Lead at Notion</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <p>"The quality of craftsmanship is exceptional. Our employees love the ergonomic design and
+                                modern aesthetic."</p>
+                            <cite>— Michael R., CEO at TechStart</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <p>"From consultation to installation, the service was impeccable. Our meeting room now
+                                reflects our corporate identity perfectly."</p>
+                            <cite>— Emma L., Operations Director at GlobalCorp</cite>
+                        </div>
+                        <div class="testimonial-card">
+                            <p>"Investing in ARLO furniture was the best decision for our startup. The environment
+                                inspires creativity and focus."</p>
+                            <cite>— David K., Founder at InnovateLab</cite>
+                        </div>
+                    </div>
+                    <div class="testimonial-controls">
+                        <button class="testimonial-btn prev" onclick="changeTestimonial(-1)">‹</button>
+                        <div class="testimonial-dots">
+                            <span class="dot active" onclick="goToTestimonial(0)"></span>
+                            <span class="dot" onclick="goToTestimonial(1)"></span>
+                            <span class="dot" onclick="goToTestimonial(2)"></span>
+                            <span class="dot" onclick="goToTestimonial(3)"></span>
+                        </div>
+                        <button class="testimonial-btn next" onclick="changeTestimonial(1)">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section id="newsletter" class="section-padding newsletter">
+            <div class="container text-center">
+                <h2>Join Our Newsletter</h2>
+                <p>Stay updated with the latest in Scandinavian workspace trends.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your corporate email">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Map Location -->
+        <section id="map-location" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="hero-tag">Visit Us</span>
+                    <h2>Find Our Showroom</h2>
+                </div>
+                <div class="map-contact-grid">
+                    <div class="map-container">
+                        <div class="map-placeholder">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3192.6889154424175!2d3.058755615258862!3d36.75377097993068!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fb20c7e6b7b3d%3A0x8a5c8e5d4a1c3e2f!2sAlgiers%2C%20Algeria!5e0!3m2!1sen!2sus!4v1234567890"
+                                width="100%" height="450" style="border:0; border-radius: 12px;" allowfullscreen=""
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="contact-details">
+                        <h3>Algiers Showroom</h3>
+                        <div class="contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <div>
+                                <strong>Address</strong>
+                                <p>123 Business Parkway, El Biar, Algiers 16000</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <div>
+                                <strong>Phone</strong>
+                                <p>+213 123 456 78</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <p>contact@ARLO.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="clock"></i>
+                            <div>
+                                <strong>Hours</strong>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                                <p>Saturday: 10:00 AM - 4:00 PM</p>
+                                <p>Sunday: Closed</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">Get Directions</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">ARLO</div>
+                    <p>Elevating professional workspaces since 2010.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                        <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact</h3>
+                    <p>+213 123 456 78</p>
+                    <p>contact@ARLO.com</p>
+                    <div class="payment-methods">
+                        <h4>We Accept</h4>
+                        <div class="payment-icons">
+                            <span>Visa</span>
+                            <span>Mastercard</span>
+                            <span>Amex</span>
+                            <span>PayPal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ARLO. All rights reserved. <a href="#">Privacy Policy</a> | <a href="#">Terms of
+                        Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
